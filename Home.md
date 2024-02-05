@@ -50,11 +50,3 @@ If you want to submit a pull request to the repository, please follow these step
 8. **Wait for review**: After you create your pull request, it will be reviewed by the project team or other contributors. You may receive some comments or suggestions on your code, which you can address by making further changes and pushing them to your branch. Once your pull request is approved, it will be merged to the main branch of the original repository.
 
 Thank you for your interest and contribution to the project! I appreciate your help and feedback!
-
-## Contact
-If you have any questions, feedback, or suggestions about the Automate flows for Pokemon Go players, you can contact me in the following ways:
-
-- **Open a discussion**: You can start a new discussion on the discussion board of the repository. This is the best way to share your ideas, ask for help, or connect with other users.
-- **Comment on the main thread**: You can also comment on the main thread of the discussion board, where we introduce ourselves and our project. You can tell us about yourself and your experience with Automate flows.
-
-I look forward to hearing from you and appreciate your interest and support!
