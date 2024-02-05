@@ -1,6 +1,4 @@
-# Welcome to the Automate Flows for Pokemon Go Players Wiki!
-
-## Introduction
+# Introduction
 
 This repository hosts a variety of Automate flows tailored for Pokemon Go players. Built with LlamaLab’s Automate, these flows offer automation solutions for common in-game tasks. All flows are designed to work with the free version of Automate. It’s recommended to disable logging while using these flows, as the logs can become quite lengthy over time.
 
