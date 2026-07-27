@@ -19,6 +19,7 @@ This repository hosts a variety of Automate flows tailored for Pokemon Go player
 - **Trade Pokemon**: This flow automates Pokemon trading in Pokémon Go, activated by the volume down button. You need to perform a trade manually first and set up a search string within the game. After the first trade, ensure the player profile is open on both devices. To stop the flow, you need to manually stop it in the Automate app.
 - **PoGo CalcIV scan & rename V2**: This flow automates Pokémon scanning and renaming in conjunction with CalcIV, activated by the volume down button. You need to have CalcIV installed and set up a nickname profile. To stop the flow, press the volume up button.
 - **Endless raid lobby**: This flow re-adds you to the Pokémon Go raid lobby repeatedly before the countdown ends, aiming to signal your presence to others. It is activated by the volume down button. To stop the flow, press the volume up button.
+- **Auto Battle**: Loops battles against Candela until you stop. Activated from gbl summary screen, press the volume down button. To stop the flow, press the volume up button.
 - **Go++ [German]**: Dieser Flow für Pokémon GO Plus + zählt und analysiert Items und Pokémon-Fänge. Informationen werden in einer Benachrichtigung angezeigt. Er ist aktiviert durch die Leiser-Taste. Zum Anhalten den Lauter-Knopf drücken. (This flow for Pokémon GO Plus + counts and analyzes items and Pokémon catches. Information is displayed in a notification. It is activated by the volume down button. To stop, press the volume up button.)
 
 ## Contributing
